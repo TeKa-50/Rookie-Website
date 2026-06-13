@@ -1,0 +1,782 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #0f172a; 
+    color: #f8fafc;
+}
+ul.a{
+    list-style-type: none;
+    margin: 0;
+    padding: 12px;
+
+    background: linear-gradient(
+        to right,
+        rgba(0, 179, 250, 0.95),
+        rgba(0, 67, 83, 0.92)
+    );
+
+    border-radius: 12px;
+
+    box-shadow:
+    0 0 15px rgba(0, 150, 180, 0.25),
+    0 4px 12px rgba(0,0,0,0.4);
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(4px);
+
+    transition: all 0.3s ease;
+    display: flex; 
+    align-items: center;
+}
+ul.a:hover{
+    box-shadow:
+    0 0 20px rgba(0, 180, 220, 0.35),
+    0 6px 18px rgba(0,0,0,0.5);
+
+    transform: translateY(-2px);
+}
+li{
+    margin: 0 6px;
+}
+
+li a{
+    display: block;
+
+    padding: 14px 22px;
+
+    color: rgb(240, 240, 240);
+
+    text-decoration: none;
+
+    text-align: center;
+
+    font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    letter-spacing: 0.5px;
+
+    border-radius: 10px;
+
+    transition: 
+    background 0.3s ease,
+    transform 0.2s ease,
+    box-shadow 0.3s ease;
+
+    text-shadow: 0 0 4px rgba(255,255,255,0.15);
+}
+li a:hover{
+
+    background: rgba(42, 0, 139, 0.45);
+
+    box-shadow:
+    0 0 12px rgba(70, 100, 255, 0.25);
+
+    transform: translateY(-2px);
+
+    color: white;
+}
+li.menu-icono {
+    margin-left: auto; 
+    margin-right: 0;
+}
+.seccion-principal {
+    flex: 1;
+    display: flex;
+    justify-content: center;  /* Centra horizontalmente */
+    align-items: center;      /* Centra verticalmente */
+}
+.contenedor-logo {
+    display: inline-block;
+    margin-bottom: 10vh; 
+    text-align: center;
+}
+
+.logo-saltarin {
+    width: 1000px; 
+    height: auto;
+    animation: saltitos 0.6s infinite alternate cubic-bezier(0.45, 0.05, 0.55, 0.95);
+}
+@keyframes saltitos {
+    0% {
+        transform: translateY(0); 
+    }
+    100% {
+        transform: translateY(-25px); 
+    }
+}
+.contenido-wiki {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    margin-top: -5vh; 
+    position: relative;
+    z-index: 5;
+}
+
+.seccion-wiki {
+    background: linear-gradient(
+        135deg, 
+        rgba(15, 23, 42, 0.85), 
+        rgba(30, 41, 59, 0.70)
+    );
+    
+    padding: 28px;
+    border-radius: 16px;
+    margin-bottom: 35px;
+    border: 1px solid rgba(0, 179, 250, 0.2);
+    border-left: 6px solid #00b3fa;
+    box-shadow: 
+        0 4px 20px rgba(0, 0, 0, 0.4),
+        inset 0 0 15px rgba(0, 179, 250, 0.05);
+    transition: 
+        transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), 
+        box-shadow 0.4s ease, 
+        border-color 0.4s ease,
+        background-color 0.4s ease;       
+    cursor: pointer;
+}
+.seccion-wiki h2 {
+    color: #00b3fa;
+    text-align: center;
+    margin-top: 0;
+    font-size: 26px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    letter-spacing: 0.5px;
+    text-shadow: 0 0 8px rgba(0, 179, 250, 0.4);
+    transition: text-shadow 0.4s ease, color 0.4s ease;
+}
+.seccion-wiki p {
+    line-height: 1.7;
+    font-size: 16px;
+    color: #cbd5e1; 
+}
+.seccion-wiki:hover {
+    transform: translateY(-8px) scale(1.01);
+    background: rgba(15, 23, 42, 0.95);
+    border-color: rgba(0, 179, 250, 0.6);
+    border-left-color: #00e5ff; /* Tonalidad cian más brillante en el borde */
+    box-shadow: 
+        0 15px 30px rgba(0, 0, 0, 0.6),
+        0 0 20px rgba(0, 179, 250, 0.35),               /* Brillo exterior celeste */
+        inset 0 0 20px rgba(0, 229, 255, 0.15);         /* Brillo interior */
+}
+.seccion-wiki:hover h2 {
+    color: #00e5ff;
+    text-shadow: 
+        0 0 12px rgba(0, 229, 255, 0.7),
+        0 0 25px rgba(0, 179, 250, 0.4);
+}
+.creditos-autor h3 {
+    color: #00b3fa;
+    margin-top: 0;
+}
+.creditos-autor p {
+    margin: 8px 0;
+}
+.footer{
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background: linear-gradient(to right,
+#000000,
+#00547ac9,
+#000000);
+    color: aliceblue;
+    text-align: center;
+    text-shadow: 0 0 5px rgba(255,255,255,0.2);
+}
+.imagen-lateral {
+    position: fixed;
+    top: 50%;                  /* Las centra verticalmente */
+    transform: translateY(-50%);
+    width: 180px;              /* Ajusta el ancho según el tamaño de tus imágenes */
+    height: auto;
+    z-index: 10;               /* Asegura que queden visibles sobre el fondo */
+    pointer-events: none;      /* Evita que estorben si el usuario intenta hacer clic cerca */
+}
+.imagen-lateral.izq-rebotando {
+    left: 20px;
+    animation: reboteSuave 2s infinite ease-in-out;
+}
+.imagen-lateral.der-rebotando {
+    right: 20px;
+    animation: reboteSuave 2.3s infinite ease-in-out;
+}
+@keyframes reboteSuave {
+    0%, 100% {
+        transform: translateY(-50%); 
+    }
+    50% {
+        transform: translateY(-65px); 
+    }
+}
+@media (max-width: 1100px) {
+    .imagen-lateral {
+        display: none;
+    }
+}
+.contenido-wiki-historia {
+    max-width: 85%;
+    margin: 0 auto;
+    padding: 20px;
+    margin-top: -5vh; 
+    position: relative;
+    z-index: 5;
+}
+
+.seccion-wiki-historia {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    
+    background: linear-gradient(
+        135deg, 
+        rgba(15, 23, 42, 0.85), 
+        rgba(30, 41, 59, 0.70)
+    );
+    
+    padding: 28px;
+    border-radius: 16px;
+    margin-bottom: 35px;
+    
+    border: 1px solid rgba(0, 179, 250, 0.2);
+    border-left: 6px solid #00b3fa;
+    
+    box-shadow: 
+        0 4px 20px rgba(0, 0, 0, 0.4),
+        inset 0 0 15px rgba(0, 179, 250, 0.05);
+        
+    transition: 
+        transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), 
+        box-shadow 0.4s ease, 
+        border-color 0.4s ease,
+        background-color 0.4s ease;
+        
+    cursor: pointer;
+}
+
+.seccion-wiki-historia:hover {
+    transform: translateY(-8px) scale(1.01);
+    background: rgba(15, 23, 42, 0.95);
+    border-color: rgba(0, 179, 250, 0.6);
+    border-left-color: #00e5ff;
+    
+    box-shadow: 
+        0 15px 30px rgba(0, 0, 0, 0.6),
+        0 0 20px rgba(0, 179, 250, 0.35),
+        inset 0 0 20px rgba(0, 229, 255, 0.15);
+}
+
+
+.seccion-wiki-historia h2 {
+    color: #00b3fa;
+    text-align: left;
+    margin-top: 0;
+    font-size: 26px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    letter-spacing: 0.5px;
+    text-shadow: 0 0 8px rgba(0, 179, 250, 0.4);
+    transition: text-shadow 0.4s ease, color 0.4s ease;
+}
+
+.seccion-wiki-historia:hover h2 {
+    color: #00e5ff;
+    text-shadow: 
+        0 0 12px rgba(0, 229, 255, 0.7),
+        0 0 25px rgba(0, 179, 250, 0.4);
+}
+
+
+.seccion-wiki-historia p {
+    line-height: 1.7;
+    font-size: 16px;
+    color: #cbd5e1;
+}
+
+.texto-tomo {
+    flex: 1;
+    text-align: left;
+}
+
+
+.img-tomo {
+    width: 130px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.seccion-wiki-historia:hover .img-tomo {
+    transform: scale(1.05);
+}
+.cabecera-personajes {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.cabecera-personajes h1 {
+    font-size: 36px;
+    color: #00e5ff;
+    text-shadow: 0 0 15px rgba(0, 229, 255, 0.5);
+    margin-bottom: 5px;
+}
+
+.cabecera-personajes p {
+    color: #94a3b8;
+    font-size: 16px;
+    font-style: italic;
+    margin-top: 0;
+}
+
+
+.contenido-wiki-personajes {
+    max-width: 92%;
+    margin: 0 auto;
+    padding: 20px;
+    margin-top: 2px;
+    position: relative;
+    z-index: 5;
+}
+
+.seccion-wiki-personajes {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 35px;
+    margin-bottom: 40px;
+    border-radius: 20px;
+    
+    background: linear-gradient(
+        135deg, 
+        rgba(15, 23, 42, 0.85), 
+        rgba(30, 41, 59, 0.70)
+    );
+    
+    border: 1px solid rgba(0, 179, 250, 0.2);
+    border-left: 6px solid #00b3fa;
+    
+    box-shadow: 
+        0 6px 25px rgba(0, 0, 0, 0.5),
+        inset 0 0 20px rgba(0, 179, 250, 0.05);
+        
+    transition: 
+        transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), 
+        box-shadow 0.4s ease, 
+        border-color 0.4s ease;
+    
+    cursor: pointer;
+}
+
+.seccion-wiki-personajes:nth-child(even) {
+    flex-direction: row-reverse;
+    border-left: 1px solid rgba(0, 179, 250, 0.2);
+    border-right: 6px solid #00b3fa;
+}
+
+.seccion-wiki-personajes:hover {
+    transform: translateY(-8px) scale(1.01);
+    background: rgba(15, 23, 42, 0.95);
+    border-color: rgba(0, 179, 250, 0.6);
+}
+
+.seccion-wiki-personajes:hover {
+    box-shadow: 
+        0 20px 40px rgba(0, 0, 0, 0.6),
+        0 0 25px rgba(0, 179, 250, 0.35),
+        inset 0 0 20px rgba(0, 229, 255, 0.15);
+}
+
+.texto-personaje {
+    flex: 1;
+}
+
+.seccion-wiki-personajes h2 {
+    color: #00b3fa;
+    margin-top: 0;
+    font-size: 28px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    letter-spacing: 0.5px;
+    text-shadow: 0 0 8px rgba(0, 179, 250, 0.4);
+    transition: text-shadow 0.4s ease, color 0.4s ease;
+}
+
+.seccion-wiki-personajes:nth-child(even) h2 {
+    text-align: right; 
+}
+
+.seccion-wiki-personajes:hover h2 {
+    color: #00e5ff;
+    text-shadow: 0 0 12px rgba(0, 229, 255, 0.7);
+}
+
+.seccion-wiki-personajes p {
+    line-height: 1.8;
+    font-size: 16.5px;
+    color: #cbd5e1;
+    text-align: justify;
+}
+
+
+.img-personaje {
+    width: 200px; /* Tamaño ideal y visible para ilustrar los personajes */
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6);
+    border: 2px solid rgba(0, 179, 250, 0.3);
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), border-color 0.4s ease;
+}
+
+.seccion-wiki-personajes:hover .img-personaje {
+    transform: scale(1.06) rotate(1deg); 
+    border-color: #00e5ff;
+}
+.cabecera-mangas {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.cabecera-mangas h1 {
+    font-size: 36px;
+    color: #00e5ff;
+    text-shadow: 0 0 15px rgba(0, 229, 255, 0.5);
+    margin-bottom: 5px;
+}
+
+.cabecera-mangas p {
+    color: #94a3b8;
+    font-size: 16px;
+    font-style: italic;
+    margin-top: 0;
+}
+
+.contenido-wiki-mangas {
+    max-width: 85%;
+    margin: 0 auto;
+    padding: 20px;
+    margin-top: 2px;
+    position: relative;
+    z-index: 5;
+}
+
+.seccion-wiki-mangas {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 24px;
+    margin-bottom: 25px;
+    border-radius: 14px;
+    
+    background: linear-gradient(
+        135deg, 
+        rgba(15, 23, 42, 0.85), 
+        rgba(30, 41, 59, 0.70)
+    );
+    
+    border: 1px solid rgba(0, 179, 250, 0.15);
+    border-left: 6px solid #00b3fa;
+    
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.seccion-wiki-mangas:hover {
+    border-color: rgba(0, 229, 255, 0.5);
+    border-left-color: #00e5ff;
+    box-shadow: 
+        0 10px 25px rgba(0, 0, 0, 0.5),
+        0 0 15px rgba(0, 179, 250, 0.25);
+}
+
+.info-manga {
+    flex: 1;
+}
+
+.seccion-wiki-mangas h2 {
+    color: #00b3fa;
+    margin: 0 0 10px 0;
+    font-size: 24px;
+    font-family: 'Segoe UI', sans-serif;
+    letter-spacing: 1px;
+    text-shadow: 0 0 5px rgba(0, 179, 250, 0.3);
+}
+
+.seccion-wiki-mangas:hover h2 {
+    color: #00e5ff;
+}
+
+.tabla-manga {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.tabla-manga td {
+    padding: 6px 0;
+    color: #cbd5e1;
+}
+
+.tabla-manga td:first-child {
+    width: 160px; 
+    color: #00b3fa;
+}
+
+
+.img-manga {
+    width: 100px;
+    height: auto;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.seccion-wiki-mangas:hover .img-manga {
+    animation: ringRing 0.15s infinite alternate;
+}
+
+@keyframes ringRing {
+    0% {
+        transform: rotate(-3deg);
+    }
+    100% {
+        transform: rotate(3deg);
+    }
+}
+.acompanante-mangas {
+    position: fixed;        
+    top: 50%;               
+    transform: translateY(-50%); 
+    width: 160px;           
+    height: auto;
+    z-index: 1;             
+    opacity: 0.6;           
+    transition: opacity 0.4s ease, transform 0.4s ease; 
+    pointer-events: none;   
+}
+
+.acompanante-mangas.izq {
+    left: 20px;              
+    animation: balanceoSuaverIzq 4s infinite ease-in-out; 
+}
+
+.acompanante-mangas.der {
+    right: 20px;             
+    animation: balanceoSuaverDer 4s infinite ease-in-out; 
+}
+
+body:has(.contenido-wiki-mangas:hover) .acompanante-mangas {
+    opacity: 0.9;            
+}
+
+.acompanante-mangas img {
+    width: 200%;
+    height: auto;
+    filter: drop-shadow(0 0 10px rgba(0, 179, 250, 0.4)); 
+}
+
+
+@keyframes balanceoSuaverIzq {
+    0%, 100% {
+        transform: translateY(-50%) translateX(0);
+    }
+    50% {
+        transform: translateY(-60%) translateX(10px); 
+    }
+}
+
+@keyframes balanceoSuaverDer {
+    0%, 100% {
+        transform: translateY(-50%) translateX(0);
+    }
+    50% {
+        transform: translateY(-60%) translateX(-10px); 
+    }
+}
+
+@media (max-width: 1200px) {
+    .acompanante-mangas {
+        display: none;
+    }
+    
+    .contenido-wiki-mangas {
+        max-width: 92%;
+    }
+}
+
+.cabecera-contacto {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.cabecera-contacto h1 {
+    font-size: 36px;
+    color: #00e5ff;
+    text-shadow: 0 0 15px rgba(0, 229, 255, 0.5);
+    margin-bottom: 5px;
+}
+
+.cabecera-contacto p {
+    color: #94a3b8;
+    font-size: 16px;
+    font-style: italic;
+    margin-top: 0;
+}
+
+.contenedor-contacto-wiki {
+    max-width: 950px; 
+    margin: 0 auto;
+    padding: 20px;
+    margin-bottom: 100px;
+    position: relative;
+    z-index: 5;
+    display: flex;
+    align-items: center;  
+    gap: 40px;            
+}
+
+.tarjeta-formulario-wiki {
+    background: linear-gradient(
+        135deg, 
+        rgba(15, 23, 42, 0.90), 
+        rgba(30, 41, 59, 0.80)
+    );
+    padding: 35px;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 179, 250, 0.2);
+    border-left: 6px solid #00b3fa;
+    box-shadow: 
+        0 8px 32px rgba(0, 0, 0, 0.5),
+        inset 0 0 20px rgba(0, 179, 250, 0.05);
+    transition: border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.tarjeta-formulario-wiki:hover {
+    border-color: rgba(0, 229, 255, 0.5);
+    border-left-color: #00e5ff;
+    box-shadow: 
+        0 15px 35px rgba(0, 0, 0, 0.6),
+        0 0 20px rgba(0, 179, 250, 0.25);
+}
+
+.tarjeta-formulario-wiki h2 {
+    color: #00b3fa;
+    margin-top: 0;
+    font-size: 26px;
+    font-family: 'Segoe UI', sans-serif;
+    letter-spacing: 0.5px;
+    text-shadow: 0 0 8px rgba(0, 179, 250, 0.3);
+}
+
+.subtexto-formulario {
+    color: #94a3b8;
+    font-size: 14.5px;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.grupo-formulario {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.grupo-formulario label {
+    color: #cbd5e1;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-family: 'Segoe UI', sans-serif;
+    letter-spacing: 0.3px;
+}
+
+.formulario-tempest input[type="text"],
+.formulario-tempest input[type="email"],
+.formulario-tempest select,
+.formulario-tempest textarea {
+    width: 100%;
+    padding: 12px 15px;
+    background-color: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(0, 179, 250, 0.3);
+    border-radius: 8px;
+    color: #f8fafc;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+.formulario-tempest input:focus,
+.formulario-tempest select:focus,
+.formulario-tempest textarea:focus {
+    outline: none;
+    border-color: #00e5ff;
+    background-color: rgba(15, 23, 42, 0.9);
+    box-shadow: 0 0 10px rgba(0, 229, 255, 0.3);
+}
+
+.formulario-tempest select option {
+    background-color: #0f172a;
+    color: #f8fafc;
+}
+
+.boton-tempest {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #00b3fa, #004353);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: 'Segoe UI', sans-serif;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.5);
+    margin-top: 10px;
+}
+
+.boton-tempest:hover {
+    background: linear-gradient(135deg, #00e5ff, #00547a);
+    box-shadow: 0 0 15px rgba(0, 229, 255, 0.4);
+    transform: translateY(-2px);
+}
+
+.boton-tempest:active {
+    transform: translateY(0);
+}
+
+.credito-insta-sutil {
+    position: fixed;
+    right: 15px;
+    bottom: 45px;             
+    font-size: 11px;          
+    font-family: Arial, sans-serif;
+    color: #94a3b8;           
+    text-decoration: none;
+    opacity: 0.35;           
+    z-index: 100;             
+    transition: opacity 0.3s ease, color 0.3s ease;
+}
+.credito-insta-sutil:hover {
+    opacity: 0.8;
+    color: #00e5ff;           
+}

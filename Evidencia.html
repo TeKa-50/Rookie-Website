@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Wiki</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif, Comic-SansMC;
+    display:flex;
+    height:100vh;
+}
+
+/* MENÚ */
+.sidebar{
+    width:200px;
+    background:#0e515a;
+    color:rgb(255, 255, 255);
+    padding:15px;
+}
+
+.sidebar h2{
+    text-align:center;
+}
+
+.sidebar ul{
+    list-style:none;
+    padding:0;
+}
+
+.sidebar li{
+    padding:50px;
+}
+
+.sidebar a{
+    color:rgb(255, 255, 255);
+    text-decoration:none;
+    display:block;
+    border-radius:5px;
+    font-style: italic;
+}
+
+.sidebar a:hover{
+    background:#2851af;
+}
+
+/* CONTENIDO */
+.content{
+    flex:1;
+    padding:30px;
+    overflow-y:auto;
+}
+
+/* OCULTAR TODAS LAS PÁGINAS */
+.page{
+    display:none;
+}
+
+/* MOSTRAR PÁGINA SELECCIONADA */
+.page:target{
+    display:block;
+}
+
+/* MOSTRAR INICIO POR DEFECTO */
+#inicio{
+    display:block;
+}
+
+h1{
+    border-bottom:2px solid #df0606;
+    padding-bottom:5px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENÚ -->
+<div class="sidebar">
+    <h2>My Wiki</h2>
+    <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#Kitty">Kitty</a></li>
+        <li><a href="#css">CSS</a></li>
+        <li><a href="#js">JavaScript</a></li>
+    </ul>
+</div>
+
+<!-- CONTENIDO -->
+<div class="content">
+
+    <div id="inicio" class="page">
+        <h1>Inicio</h1>
+        <p>Bienvenido a la Wiki random (hecha por miguel), en esta habra todo tipo de cosas que a miguel se le ocurra.</p>
+        <p>Selecciona un tema en el menú a tu fakin izquierda.</p>
+    </div>
+
+    <div id="Kitty" class="page">
+        <h1>Kitty</h1>
+        <p>Una chica híbrida gato/ángel/humana
+Con heterocromia y cicatrices 
+Traumada y con ropa de Colores fríos
+Cabello marrón con mechones azules y un mechón negro
+Tímida y asustadiza</p>
+<hr>
+<img src="kitty.png" width="250px" height="250px"><br> Este es el diseño de kitty chaval
+    </div>
+
+    <div id="css" class="page">
+        <h1>CSS</h1>
+        <p>CSS permite dar estilo y diseño a una página web.</p>
+
+</div>
+
+</body>
+</html>

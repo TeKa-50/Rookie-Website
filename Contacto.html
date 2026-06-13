@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Contacto - Gran Federación de Tempest</title>
+        <link rel="stylesheet" href="estilos.css">
+        <link rel="icon" href="bola.png">
+    </head>
+    <body>
+        
+        <ul class="a">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="Historia.html">Historia</a></li>
+            <li><a href="Personajes.html">Personaje</a></li>
+            <li><a href="Mangas.html">Mangas</a></li>
+            <li><a href="Contacto.html">Contactos</a></li>
+            <li class="menu-icono"><img src="bola.png" width="42.5px" alt="icono"></li>
+        </ul>
+
+        <div class="cabecera-contacto">
+            <h1>Registro de Inmigración</h1>
+            <p>Envía tu solicitud formal evaluada por la red de análisis del "Gran Sabio"</p>
+        </div>
+
+        <div class="contenedor-contacto-wiki">
+            <div class="alerta-izquierda-formulario">
+                <img src="Multimedia.jpg" alt="Aviso del Gran Sabio">
+            </div>
+            <div class="tarjeta-formulario-wiki">
+                <h2>Formulario de Residencia</h2>
+                <p class="subtexto-formulario">Completa los campos mágicos obligatorios para iniciar el proceso de evaluación.</p>
+                
+                <form action="#" method="POST" class="formulario-tempest">
+                    
+                    <div class="grupo-formulario">
+                        <label for="nombre">Nombre del Aventurero o Monstruo:</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Rigurd, Souei o tu nombre" required>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="correo">Canal de Comunicación Mágica (Email):</label>
+                        <input type="email" id="correo" name="correo" placeholder="tu-correo@gremio.com" required>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="motivo">Propósito de su Estadía:</label>
+                        <select id="motivo" name="motivo" required>
+                            <option value="" disabled selected>-- Selecciona una opción --</option>
+                            <option value="comercio">Comerciar productos con la Federación</option>
+                            <option value="asilo">Solicitar asilo político o residencia definitiva</option>
+                            <option value="turismo">Turismo en los laberintos y aguas termales</option>
+                            <option value="duelo">Retar a un duelo amistoso a Benimaru</option>
+                        </select>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="mensaje">Petición Formal para el Líder Supremo Rimuru:</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe aquí los detalles de tu solicitud..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="boton-tempest">Enviar Solicitud</button>
+                    
+                </form>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Miguel Angel Castillo Moncada 2295019 DPW</p>
+        </div>
+        <a href="https://instagram.com/teka50231" target="_blank" class="credito-insta-sutil">
+            Autor de la página: @teka50231
+        </a>
+        
+    </body>
+</html>
